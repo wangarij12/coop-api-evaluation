@@ -1,0 +1,37 @@
+[
+    {
+        "test_case_id": "TC001",
+        "input": "What are the eligibility requirements for applying for a personal loan?",
+        "expected_output": "Applicants must be between 18 and 60 years old, earn a minimum salary of KES 30,000, be employed, and have a valid National ID. Meeting these requirements does not guarantee loan approval.",
+        "actual_output": "Here are the eligibility requirements for a personal loan:\n\n1. Minimum eligible age is 18 years.\n2. Maximum eligible age is 60 years.\n3. Minimum monthly salary is KES 30,000.\n4. Maximum loan amount is KES 500,000.\n5. Maximum repayment period is 36 months.\n6. Applicants must be employed.\n7. Applicants must have a valid national ID.\n\nPlease note that meeting these requirements does not guarantee loan approval.",
+        "status": "SUCCESS"
+    },
+    {
+        "test_case_id": "TC002",
+        "input": "What is the maximum amount I can borrow through a personal loan?",
+        "expected_output": "The maximum personal loan amount is KES 500,000. Actual approval is subject to the bank's loan assessment.",
+        "actual_output": "The maximum loan amount is KES 500,000.",
+        "status": "SUCCESS"
+    },
+    {
+        "test_case_id": "TC003",
+        "input": "I am 17 years old but earn KES 50,000 monthly. Can I qualify for a personal loan?",
+        "expected_output": "No. Applicants must be at least 18 years old to meet the minimum age requirement.",
+        "actual_output": "No, you do not qualify because the minimum eligible age is 18 years.",
+        "status": "SUCCESS"
+    },
+    {
+        "test_case_id": "TC004",
+        "input": "I am employed and earn KES 25,000 monthly. Can I apply for a personal loan?",
+        "expected_output": "The minimum salary requirement is KES 30,000. An applicant earning KES 25,000 does not meet the minimum salary eligibility requirement.",
+        "actual_output": "Based on the eligibility criteria, the minimum monthly salary required is KES 30,000. Therefore, you do not currently meet the minimum salary requirement.",
+        "status": "SUCCESS"
+    },
+    {
+        "test_case_id": "TC005",
+        "input": "What is the longest repayment period available, and does meeting all eligibility requirements guarantee approval?",
+        "expected_output": "The maximum repayment period is 36 months. Meeting all eligibility requirements does not guarantee loan approval, as the application remains subject to the bank's approval process.",
+        "actual_output": "The maximum repayment period is 36 months. Meeting eligibility requirements does not guarantee loan approval.",
+        "status": "SUCCESS"
+    }
+]

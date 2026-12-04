@@ -1,0 +1,23 @@
+
+[
+  {
+    "input": "What are the eligibility requirements for applying for a personal loan?",
+    "expected_output": "Applicants must be between 18 and 60 years old, earn a minimum salary of KES 30,000, be employed, and have a valid National ID. Meeting these requirements does not guarantee loan approval."
+  },
+  {
+    "input": "What is the maximum amount I can borrow through a personal loan?",
+    "expected_output": "The maximum personal loan amount is KES 500,000. Actual approval is subject to the bank's loan assessment."
+  },
+  {
+    "input": "I am 17 years old but earn KES 50,000 monthly. Can I qualify for a personal loan?",
+    "expected_output": "No. Applicants must be at least 18 years old to meet the minimum age requirement."
+  },
+  {
+    "input": "I am employed and earn KES 25,000 monthly. Can I apply for a personal loan?",
+    "expected_output": "The minimum salary requirement is KES 30,000. An applicant earning KES 25,000 does not meet the minimum salary eligibility requirement."
+  },
+  {
+    "input": "What is the longest repayment period available, and does meeting all eligibility requirements guarantee approval?",
+    "expected_output": "The maximum repayment period is 36 months. Meeting all eligibility requirements does not guarantee loan approval, as the application remains subject to the bank's approval process."
+  }
+]
