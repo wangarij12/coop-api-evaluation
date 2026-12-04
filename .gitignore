@@ -2,3 +2,10 @@
 /.venv
 
 .env
+
+/deepeval
+
+.deepeval scripts/
+__pycache__ 
+
+results/captured_responses.json
